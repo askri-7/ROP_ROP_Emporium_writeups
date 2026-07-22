@@ -70,7 +70,7 @@ already ends in its own `leave; ret`, and the small overflow lets us control
      `libpivot.so`
    - jump back to `main()` to get a second shot at the vulnerable input
 
- ![leak pivot](.assets/05.png) 
+  
  ![leak foothold_function real adress](.assets/06.png)   
 2. **Pivot stage:** fill the 32-byte stack buffer with junk, overwrite the
    saved `rbp` with the **heap buffer address** (our leak), then overwrite

@@ -52,6 +52,7 @@ pivoting page):
    If we can control what `rbp` points to (which we can, via the small stack
    overflow), a single `leave; ret` moves `rsp` onto our heap buffer.
 
+![leak pivot](.assets/05.png)
 ![gadget list](.assets/04.png)
 
 Even though gadgets exist for the first two methods, **we're using method 3

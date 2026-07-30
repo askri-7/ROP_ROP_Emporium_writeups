@@ -227,5 +227,5 @@ The `.bss` write gadget was our only way to place a string in memory, but it cam
 This is a classic example of **post-write memory patching** in ROP exploits: use what's available, accept the corruption, then undo it with arithmetic gadgets.
 
 ---
-![Flag captured. 🚩](assets/flag.png)
+![Flag captured. 🚩](rop_badchars/assets/flag.png)
 

